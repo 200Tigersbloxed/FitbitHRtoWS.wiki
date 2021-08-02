@@ -1,3 +1,7 @@
+# ATTENTION
+
+**This guide is for legacy versions of FitbitHRtoWS (v1.3.0 and below). Please see the new guide for Version 1.4.0 and above!**
+
 # Setting Up
 This section is split into two parts. Part 1 is for setting up the Websocket and Part 2 for setting up the app.
 
