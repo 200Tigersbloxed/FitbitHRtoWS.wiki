@@ -39,7 +39,7 @@ You will need to *Port Forward* at least the WebSocket Port (TCP) for your watch
 
 *For Windows:*
 
-Run the `hrtows-win-x64.exe` executable.
+Run the `hrtows-windows-x64.exe` executable.
 
 *For Linux:*
 
