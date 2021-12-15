@@ -8,7 +8,7 @@ It is always recommended to host your own local server if you can, as it reduces
 
 ## NOTE
 
-Public Servers are only available on Version *1.5.0* and above! Please see the [Setup Page](https://github.com/200Tigersbloxed/FitbitHRtoWS/wiki/Setup) for more information on installing the app.
+Public Servers are only available on Version *1.6.4* and above! Please see the [Setup Page](https://github.com/200Tigersbloxed/FitbitHRtoWS/wiki/Setup) for more information on installing the app.
 
 The Public WebSocket Server only supports **TLS 1.2**, meaning that every client must be able to connect securely over the WebSocket. The API does not require TLS 1.2 to get data. (See API section)
 
