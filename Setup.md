@@ -2,6 +2,14 @@
 
 An entire guide on how to setup FitbitHRtoWS for version 1.4.0 and above
 
+# IMPORTANT
+
+Because of Fitbit's App, there is a low success rate of getting a local server running properly. 
+Please consider using **[Public Servers](https://github.com/200Tigersbloxed/FitbitHRtoWS/wiki/Public-Server)** as they have a very low failure rate 
+(meaning it will probably work)
+
+# READ THAT ABOVE BEFORE CONTINUING
+
 ## Server
 
 This part of the setup is for setting up the server on the device which you'll be listening for the HeartRate information. This is tested for Windows x64, but should also work on Linux x64 and Mac via. Wine or Node (source code).
