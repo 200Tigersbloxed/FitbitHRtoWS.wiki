@@ -8,6 +8,9 @@ Because of Fitbit's App, there is a low success rate of getting a local server r
 Please consider using **[Public Servers](https://github.com/200Tigersbloxed/FitbitHRtoWS/wiki/Public-Server)** as they have a very low failure rate 
 (meaning it will probably work)
 
+If you choose to use Public Servers, please skip past the Server section of this guide and start at the 
+**[Fitbit App](https://github.com/200Tigersbloxed/FitbitHRtoWS/wiki/Setup#fitbit-app)** portion.
+
 # READ THAT ABOVE BEFORE CONTINUING
 
 ## Server
