@@ -38,7 +38,7 @@ The top bar should turn purple and you should see your code at the bottom. Note 
 
 The domain to use for any client would be
 
-`wss://fitbit.fortnite.lol/?code=[your code]`
+`wss://fitbit.fortnite.lol:2096/?code=[your code]`
 
 Replace `[your code]` with the *exact* code you entered for the Public Server Code setting, or displayed at the bottom of the watch app.
 
